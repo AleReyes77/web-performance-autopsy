@@ -1,0 +1,22 @@
+name: Feature request
+description: Propose a new cause, evidence source or improvement.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Which slowness should the autopsy explain?
+      description: Describe the situation and the evidence that would prove it (no private data).
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Proposed solution
+  - type: dropdown
+    id: contribute
+    attributes:
+      label: Would you like to implement it?
+      options:
+        - "Yes, I can open a pull request (I will sign the CLA)"
+        - "No, just proposing"

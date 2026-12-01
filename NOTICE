@@ -1,0 +1,31 @@
+Web Performance Autopsy — causal web performance analysis
+Copyright (C) 2026 Alejandro Reyes
+
+This program is free software: you can redistribute it and/or modify it under
+the terms of the GNU Affero General Public License as published by the Free
+Software Foundation, either version 3 of the License, or (at your option) any
+later version. See LICENSE.
+
+This program is distributed in the hope that it will be useful, but WITHOUT ANY
+WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A
+PARTICULAR PURPOSE. See the GNU Affero General Public License for more details.
+
+Network use: if you run a modified version of Web Performance Autopsy as a
+service that users interact with over a network, section 13 of the AGPL
+requires you to offer those users the complete corresponding source code of
+your version.
+
+Commercial licensing: organizations that cannot comply with the AGPL (for
+example, to embed Web Performance Autopsy in a closed-source product or a SaaS
+offering without publishing their changes) can obtain a commercial license
+from the copyright holder. See LICENSING.md.
+
+Trademarks: "Web Performance Autopsy" and its logo are trademarks of the
+author. They are NOT licensed under the AGPL. See TRADEMARKS.md.
+
+Premium modules distributed separately by the author (private repository) are
+not part of this program and are not covered by this notice.
+
+Lighthouse, PageSpeed Insights, Chrome and Edge are trademarks of their
+respective owners; this project reads their output formats and is not
+affiliated with or endorsed by them.

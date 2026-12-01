@@ -1,0 +1,47 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    name: Node ${{ matrix.node }} on ${{ matrix.os }}
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+        node: [22, 24]
+    env:
+      # Hosted Linux runners cannot start Chrome's sandbox (unprivileged user namespaces are restricted).
+      # Throwaway VM only: never set this on a machine you use.
+      AUTOPSY_NO_SANDBOX: ${{ matrix.os == 'ubuntu-latest' && '1' || '' }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: ${{ matrix.node }}
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - run: npm run typecheck
+      - name: Tests (includes a live run with the runner's Chrome)
+        run: npm test
+      - name: Secret scan (working tree)
+        run: npm run scan:secrets
+      - name: Smoke test
+        run: |
+          node packages/cli/dist/main.js analyze examples/fixtures/slow-site.snapshot.json --format md
+          node packages/cli/dist/main.js compare examples/fixtures/slow-site.snapshot.json examples/fixtures/fixed-site.snapshot.json
+          node packages/cli/dist/main.js analyze examples/fixtures/fixed-site.snapshot.json --budget lcp=2500,cls=0.1 --out autopsy-report.html

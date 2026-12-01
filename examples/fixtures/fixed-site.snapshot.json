@@ -1,0 +1,434 @@
+{
+ "schemaVersion": 1,
+ "url": "http://127.0.0.1:4810/fixed/",
+ "finalUrl": "http://127.0.0.1:4810/fixed/",
+ "collectedAt": "2026-12-01T02:58:54.909Z",
+ "source": "browser",
+ "environment": {
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+  "browser": "Chrome/158.0.8127.92",
+  "device": "desktop",
+  "viewport": {
+   "width": 1350,
+   "height": 940,
+   "deviceScaleFactor": 1
+  },
+  "network": {
+   "name": "Cable",
+   "latencyMs": 150,
+   "downloadKbps": 9216,
+   "uploadKbps": 9216
+  },
+  "cpuSlowdown": 1,
+  "notes": [
+   "perf-autopsy 0.1.0 live collection (DevTools throttling, cold cache, fresh profile)"
+  ]
+ },
+ "metrics": {
+  "ttfb": 171.7,
+  "fcp": 676,
+  "lcp": 676,
+  "domContentLoaded": 388.4,
+  "load": 433
+ },
+ "resources": [
+  {
+   "id": "431B7D9EB3CB222F5F174BB7759C8F3A",
+   "url": "http://127.0.0.1:4810/fixed/",
+   "type": "document",
+   "startTime": 2.6,
+   "endTime": 191.3,
+   "method": "GET",
+   "mimeType": "text/html",
+   "status": 200,
+   "protocol": "http/1.1",
+   "priority": "VeryHigh",
+   "initiator": {
+    "type": "other"
+   },
+   "responseStart": 171.7,
+   "timing": {
+    "queueing": 17.8,
+    "dns": 0,
+    "connect": 0.9,
+    "tls": 0,
+    "wait": 150,
+    "download": 19.6
+   },
+   "transferSize": 1313,
+   "resourceSize": 1967,
+   "contentEncoding": "gzip",
+   "cacheControl": "no-cache",
+   "thirdParty": false
+  },
+  {
+   "id": "9356.2",
+   "url": "http://127.0.0.1:4810/img/hero-small.png",
+   "type": "image",
+   "startTime": 197.8,
+   "endTime": 432.1,
+   "method": "GET",
+   "mimeType": "image/png",
+   "status": 200,
+   "protocol": "http/1.1",
+   "priority": "High",
+   "initiator": {
+    "type": "parser",
+    "url": "http://127.0.0.1:4810/fixed/"
+   },
+   "responseStart": 362.7,
+   "timing": {
+    "queueing": 14.9,
+    "dns": 0,
+    "connect": 0,
+    "tls": 0,
+    "wait": 150,
+    "download": 69.4
+   },
+   "transferSize": 45158,
+   "resourceSize": 44866,
+   "cacheControl": "public, max-age=31536000, immutable",
+   "renderBlocking": "no",
+   "thirdParty": false
+  },
+  {
+   "id": "9356.3",
+   "url": "http://127.0.0.1:4810/fixed/js/vendor.js",
+   "type": "script",
+   "startTime": 198,
+   "endTime": 384.7,
+   "method": "GET",
+   "mimeType": "text/javascript",
+   "status": 200,
+   "protocol": "http/1.1",
+   "priority": "Low",
+   "initiator": {
+    "type": "parser",
+    "url": "http://127.0.0.1:4810/fixed/"
+   },
+   "responseStart": 362.9,
+   "timing": {
+    "queueing": 13.4,
+    "dns": 0,
+    "connect": 1.3,
+    "tls": 0,
+    "wait": 150,
+    "download": 21.8
+   },
+   "transferSize": 872,
+   "resourceSize": 5641,
+   "unusedBytes": 5287,
+   "contentEncoding": "gzip",
+   "cacheControl": "public, max-age=31536000, immutable",
+   "renderBlocking": "no",
+   "thirdParty": false
+  },
+  {
+   "id": "9356.4",
+   "url": "http://127.0.0.1:4810/fixed/js/app.js",
+   "type": "script",
+   "startTime": 198.1,
+   "endTime": 384.5,
+   "method": "GET",
+   "mimeType": "text/javascript",
+   "status": 200,
+   "protocol": "http/1.1",
+   "priority": "Low",
+   "initiator": {
+    "type": "parser",
+    "url": "http://127.0.0.1:4810/fixed/"
+   },
+   "responseStart": 362.9,
+   "timing": {
+    "queueing": 14,
+    "dns": 0,
+    "connect": 0.6,
+    "tls": 0,
+    "wait": 150,
+    "download": 21.6
+   },
+   "transferSize": 629,
+   "resourceSize": 441,
+   "unusedBytes": 4,
+   "contentEncoding": "gzip",
+   "cacheControl": "public, max-age=31536000, immutable",
+   "renderBlocking": "no",
+   "thirdParty": false
+  },
+  {
+   "id": "9356.12",
+   "url": "http://127.0.0.1:4810/api/products?fast",
+   "type": "fetch",
+   "startTime": 388.1,
+   "endTime": 545.6,
+   "method": "GET",
+   "mimeType": "application/json",
+   "status": 200,
+   "protocol": "http/1.1",
+   "priority": "High",
+   "initiator": {
+    "type": "script",
+    "url": "http://127.0.0.1:4810/fixed/js/app.js"
+   },
+   "responseStart": 540.5,
+   "timing": {
+    "queueing": 2.3,
+    "dns": 0,
+    "connect": 0,
+    "tls": 0,
+    "wait": 150,
+    "download": 5.1
+   },
+   "transferSize": 465,
+   "resourceSize": 249,
+   "contentEncoding": "gzip",
+   "cacheControl": "no-cache",
+   "renderBlocking": "no",
+   "thirdParty": false
+  },
+  {
+   "id": "9356.13",
+   "url": "http://127.0.0.1:4810/api/reviews?fast",
+   "type": "fetch",
+   "startTime": 388.3,
+   "endTime": 544.1,
+   "method": "GET",
+   "mimeType": "application/json",
+   "status": 200,
+   "protocol": "http/1.1",
+   "priority": "High",
+   "initiator": {
+    "type": "script",
+    "url": "http://127.0.0.1:4810/fixed/js/app.js"
+   },
+   "responseStart": 540.6,
+   "timing": {
+    "queueing": 2.3,
+    "dns": 0,
+    "connect": 0,
+    "tls": 0,
+    "wait": 150,
+    "download": 3.5
+   },
+   "transferSize": 373,
+   "resourceSize": 42,
+   "contentEncoding": "gzip",
+   "cacheControl": "no-cache",
+   "renderBlocking": "no",
+   "thirdParty": false
+  },
+  {
+   "id": "9356.14",
+   "url": "http://127.0.0.1:4810/favicon.ico",
+   "type": "image",
+   "startTime": 444.7,
+   "endTime": 621.8,
+   "method": "GET",
+   "mimeType": "image/x-icon",
+   "status": 204,
+   "protocol": "http/1.1",
+   "priority": "High",
+   "initiator": {
+    "type": "other"
+   },
+   "responseStart": 596,
+   "timing": {
+    "queueing": 1.2,
+    "dns": 0,
+    "connect": 0,
+    "tls": 0,
+    "wait": 150,
+    "download": 25.8
+   },
+   "transferSize": 272,
+   "cacheControl": "no-cache",
+   "renderBlocking": "no",
+   "thirdParty": false
+  },
+  {
+   "id": "9356.10",
+   "url": "http://127.0.0.1:4810/img/gallery-1.png",
+   "type": "image",
+   "startTime": 536.8,
+   "endTime": 1705.7,
+   "method": "GET",
+   "mimeType": "image/png",
+   "status": 200,
+   "protocol": "http/1.1",
+   "priority": "Low",
+   "initiator": {
+    "type": "other"
+   },
+   "responseStart": 702.8,
+   "timing": {
+    "queueing": 15.8,
+    "dns": 0,
+    "connect": 0,
+    "tls": 0,
+    "wait": 150,
+    "download": 1002.9
+   },
+   "transferSize": 502584,
+   "resourceSize": 502318,
+   "cacheControl": "no-cache",
+   "renderBlocking": "no",
+   "thirdParty": false
+  },
+  {
+   "id": "9356.11",
+   "url": "http://127.0.0.1:4810/img/gallery-2.png",
+   "type": "image",
+   "startTime": 537.1,
+   "endTime": 1709.7,
+   "method": "GET",
+   "mimeType": "image/png",
+   "status": 200,
+   "protocol": "http/1.1",
+   "priority": "Low",
+   "initiator": {
+    "type": "other"
+   },
+   "responseStart": 704,
+   "timing": {
+    "queueing": 16.7,
+    "dns": 0,
+    "connect": 0,
+    "tls": 0,
+    "wait": 150,
+    "download": 1005.7
+   },
+   "transferSize": 502112,
+   "resourceSize": 501846,
+   "cacheControl": "no-cache",
+   "renderBlocking": "no",
+   "thirdParty": false
+  },
+  {
+   "id": "9356.17",
+   "url": "http://localhost:4811/tag.js?async",
+   "type": "script",
+   "startTime": 1935.6,
+   "endTime": 2260.2,
+   "method": "GET",
+   "mimeType": "text/javascript",
+   "status": 200,
+   "protocol": "http/1.1",
+   "priority": "Low",
+   "initiator": {
+    "type": "script",
+    "url": "http://127.0.0.1:4810/fixed/"
+   },
+   "responseStart": 2206.8,
+   "timing": {
+    "queueing": 2.4,
+    "dns": 0,
+    "connect": 1.2,
+    "tls": 0,
+    "wait": 267.4,
+    "download": 53.4
+   },
+   "transferSize": 46587,
+   "resourceSize": 46316,
+   "unusedBytes": 184,
+   "cacheControl": "no-cache",
+   "renderBlocking": "no",
+   "thirdParty": true
+  }
+ ],
+ "warnings": [],
+ "lcpElement": {
+  "kind": "image",
+  "tag": "IMG",
+  "selector": "body > main > div.hero:nth-of-type(1) > img",
+  "url": "http://127.0.0.1:4810/img/hero-small.png",
+  "size": 527529,
+  "resourceId": "9356.2"
+ },
+ "longTasks": [
+  {
+   "start": 2261.7,
+   "duration": 180,
+   "attribution": [
+    {
+     "url": "http://localhost:4811/tag.js?async",
+     "duration": 179.9,
+     "invoker": "http://localhost:4811/tag.js?async"
+    }
+   ]
+  }
+ ],
+ "layoutShifts": [],
+ "images": [
+  {
+   "url": "http://127.0.0.1:4810/img/hero-small.png",
+   "selector": "body > main > div.hero:nth-of-type(1) > img",
+   "naturalWidth": 1000,
+   "naturalHeight": 563,
+   "displayWidth": 968,
+   "displayHeight": 545,
+   "fetchPriority": "high",
+   "hasDimensions": true,
+   "inViewport": true
+  },
+  {
+   "url": "http://127.0.0.1:4810/img/gallery-1.png",
+   "selector": "body > main > section.gallery:nth-of-type(2) > img:nth-of-type(1)",
+   "naturalWidth": 800,
+   "naturalHeight": 500,
+   "displayWidth": 968,
+   "displayHeight": 605,
+   "loading": "lazy",
+   "hasDimensions": true,
+   "inViewport": false
+  },
+  {
+   "url": "http://127.0.0.1:4810/img/gallery-2.png",
+   "selector": "body > main > section.gallery:nth-of-type(2) > img:nth-of-type(2)",
+   "naturalWidth": 800,
+   "naturalHeight": 500,
+   "displayWidth": 968,
+   "displayHeight": 605,
+   "loading": "lazy",
+   "hasDimensions": true,
+   "inViewport": false
+  }
+ ],
+ "dom": {
+  "nodes": 41,
+  "depth": 7
+ },
+ "hasMainThreadData": true,
+ "runs": 3,
+ "metricSamples": {
+  "lcp": [
+   676,
+   660,
+   688
+  ],
+  "fcp": [
+   676,
+   660,
+   688
+  ],
+  "cls": [
+   0,
+   0,
+   0
+  ],
+  "tbt": [
+   130,
+   130,
+   130
+  ],
+  "ttfb": [
+   171.7,
+   172.4,
+   171.5
+  ],
+  "load": [
+   433,
+   452,
+   423.9
+  ]
+ }
+}

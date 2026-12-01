@@ -1,0 +1,23 @@
+{
+  "name": "@web-performance-autopsy/collector",
+  "version": "0.1.0",
+  "description": "Collects performance evidence from a real Chromium browser (Chrome or Edge) through the DevTools protocol over a private pipe. Zero dependencies.",
+  "license": "AGPL-3.0-or-later",
+  "author": "Alejandro Reyes",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": ["dist"],
+  "dependencies": { "@web-performance-autopsy/core": "0.1.0" },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AleReyes77/web-performance-autopsy.git",
+    "directory": "packages/collector"
+  }
+}

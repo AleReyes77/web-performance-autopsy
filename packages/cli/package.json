@@ -1,0 +1,24 @@
+{
+  "name": "@web-performance-autopsy/cli",
+  "version": "0.1.0",
+  "description": "perf-autopsy command line: collect, analyze, compare and budget web performance.",
+  "license": "AGPL-3.0-or-later",
+  "author": "Alejandro Reyes",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": ["dist"],
+  "bin": { "perf-autopsy": "./dist/main.js" },
+  "dependencies": { "@web-performance-autopsy/core": "0.1.0", "@web-performance-autopsy/collector": "0.1.0" },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AleReyes77/web-performance-autopsy.git",
+    "directory": "packages/cli"
+  }
+}

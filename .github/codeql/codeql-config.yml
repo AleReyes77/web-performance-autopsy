@@ -1,0 +1,6 @@
+name: Web Performance Autopsy CodeQL config
+
+# Tests and the demo store talk to 127.0.0.1 and read local fixtures on purpose.
+paths-ignore:
+  - packages/*/test
+  - examples

@@ -1,0 +1,23 @@
+name: Commercial license request
+description: Ask for a commercial license or the premium plugins.
+labels: [licensing]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This issue is public. Do not include contracts, prices, personal or company data — the conversation continues privately.
+  - type: dropdown
+    id: use
+    attributes:
+      label: Intended use
+      options:
+        - Embed in a closed-source product
+        - Offer as a hosted service (SaaS) without publishing changes
+        - Premium plugins (real-user data, bundle composition, crawls, history)
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Anything else we should know

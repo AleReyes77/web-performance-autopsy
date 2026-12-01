@@ -1,0 +1,29 @@
+name: Bug report
+description: Something in Web Performance Autopsy does not work as documented, or a cause is wrong.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Security problem? Do not use this form — report it privately: https://github.com/AleReyes77/web-performance-autopsy/security/advisories/new
+        Do not paste reports of private or internal sites. Reduce the problem to a public page or a small fictional snapshot.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you ran, what you expected and what the autopsy said instead.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: How to reproduce
+      description: The command, and a public URL or a minimal snapshot/HAR (no private data).
+      render: text
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Output of `perf-autopsy --version`, `node --version` and the browser version.
+    validations:
+      required: true

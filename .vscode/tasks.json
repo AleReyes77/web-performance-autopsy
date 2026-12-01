@@ -1,0 +1,13 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    { "label": "build", "type": "npm", "script": "build", "group": { "kind": "build", "isDefault": true }, "problemMatcher": ["$tsc"] },
+    { "label": "test", "type": "npm", "script": "test", "group": { "kind": "test", "isDefault": true }, "dependsOn": "build" },
+    { "label": "check (build + types + tests + secrets)", "type": "npm", "script": "check", "problemMatcher": ["$tsc"] },
+    { "label": "demo (EN)", "type": "npm", "script": "demo", "dependsOn": "build", "problemMatcher": [] },
+    { "label": "demo (ES)", "type": "npm", "script": "demo:es", "dependsOn": "build", "problemMatcher": [] },
+    { "label": "demo before/after", "type": "npm", "script": "demo:compare", "dependsOn": "build", "problemMatcher": [] },
+    { "label": "slow demo store", "type": "npm", "script": "demo:site", "isBackground": true, "problemMatcher": [] },
+    { "label": "scan secrets", "type": "npm", "script": "scan:secrets", "problemMatcher": [] }
+  ]
+}
