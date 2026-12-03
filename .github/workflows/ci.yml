@@ -40,6 +40,8 @@ jobs:
         run: npm test
       - name: Secret scan (working tree)
         run: npm run scan:secrets
+      - name: Open-core boundary
+        run: npm run scan:open-core
       - name: Smoke test
         run: |
           node packages/cli/dist/main.js analyze examples/fixtures/slow-site.snapshot.json --format md
