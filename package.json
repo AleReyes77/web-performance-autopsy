@@ -27,7 +27,7 @@
     "clean": "node scripts/clean.mjs",
     "typecheck": "tsc -p tsconfig.test.json",
     "test": "node --test --disable-warning=ExperimentalWarning \"packages/*/test/*.test.ts\"",
-    "check": "npm run build && npm run typecheck && npm test && npm run scan:secrets",
+    "check": "npm run build && npm run typecheck && npm test && npm run scan:secrets && npm run scan:open-core",
     "demo": "node packages/cli/dist/main.js analyze examples/fixtures/slow-site.snapshot.json",
     "demo:es": "node packages/cli/dist/main.js analyze examples/fixtures/slow-site.snapshot.json --lang es",
     "demo:html": "node packages/cli/dist/main.js analyze examples/fixtures/slow-site.snapshot.json --format html --out autopsy-report.html",
@@ -35,6 +35,7 @@
     "demo:site": "node examples/slow-site/server.mjs",
     "fixtures:record": "node scripts/record-fixtures.mjs",
     "scan:secrets": "node scripts/scan-secrets.mjs",
+    "scan:open-core": "node scripts/check-open-core.mjs",
     "evidence": "node scripts/make-evidence.mjs"
   },
   "devDependencies": {
