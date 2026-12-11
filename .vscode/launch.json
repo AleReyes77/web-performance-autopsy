@@ -1,0 +1,16 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      // F5: compila, genera el informe del ejemplo en español y lo abre en tu navegador.
+      "name": "Abrir informe de ejemplo en el navegador",
+      "type": "node-terminal",
+      "request": "launch",
+      "command": "xdg-open autopsy-report.ejemplo.html",
+      "windows": { "command": "start autopsy-report.ejemplo.html" },
+      "osx": { "command": "open autopsy-report.ejemplo.html" },
+      "cwd": "${workspaceFolder}",
+      "preLaunchTask": "generar informe de ejemplo"
+    }
+  ]
+}
