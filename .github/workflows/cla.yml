@@ -2,6 +2,13 @@ name: CLA
 
 # Contributors sign the CLA once by commenting on their pull request.
 # This workflow never checks out or runs code from the pull request.
+#
+# GitHub blocks pull_request_target on public repositories unless an Actions
+# policy allows it. This repository allows it for this workflow only, through
+# the policy "CLA: permitir pull_request_target" (Settings > Actions > Policies),
+# and the policy "Bloquear pull_request_target fuera del CLA" keeps it blocked
+# for every other workflow. Keep this file free of any step that fetches or
+# runs pull request code.
 on:
   issue_comment:
     types: [created]
