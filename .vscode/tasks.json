@@ -8,6 +8,16 @@
     { "label": "demo (ES)", "type": "npm", "script": "demo:es", "dependsOn": "build", "problemMatcher": [] },
     { "label": "demo before/after", "type": "npm", "script": "demo:compare", "dependsOn": "build", "problemMatcher": [] },
     { "label": "slow demo store", "type": "npm", "script": "demo:site", "isBackground": true, "problemMatcher": [] },
-    { "label": "scan secrets", "type": "npm", "script": "scan:secrets", "problemMatcher": [] }
+    { "label": "scan secrets", "type": "npm", "script": "scan:secrets", "problemMatcher": [] },
+    { "label": "compilar", "type": "shell", "command": "npm run build", "problemMatcher": ["$tsc"] },
+    {
+      "label": "generar informe de ejemplo",
+      "type": "process",
+      "command": "node",
+      "args": ["packages/cli/dist/main.js", "analyze", "examples/fixtures/slow-site.snapshot.json", "--lang", "es", "--format", "html", "--out", "autopsy-report.ejemplo.html"],
+      "options": { "cwd": "${workspaceFolder}" },
+      "dependsOn": "compilar",
+      "problemMatcher": []
+    }
   ]
 }
