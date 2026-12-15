@@ -39,7 +39,7 @@
     "evidence": "node scripts/make-evidence.mjs"
   },
   "devDependencies": {
-    "@types/node": "^24.19.4",
+    "@types/node": "^24.19.5",
     "typescript": "^7.0.2"
   }
 }
