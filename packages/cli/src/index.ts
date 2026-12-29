@@ -2,7 +2,7 @@
 // Copyright (C) 2026 Alejandro Reyes. Part of Web Performance Autopsy.
 
 /** perf-autopsy command line. `run()` is pure (I/O injected) so it can be tested without a terminal. */
-import { readFileSync, statSync, writeFileSync } from 'node:fs';
+import { closeSync, fstatSync, openSync, readFileSync, writeFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import {
   analyze,
@@ -157,14 +157,20 @@ function isUrl(target: string): boolean {
 
 function readJson(path: string, io: Io): unknown {
   const full = resolve(io.cwd, path);
-  let size: number;
+  let fd: number;
   try {
-    size = statSync(full).size;
+    fd = openSync(full, 'r');
   } catch {
     throw new UsageError(`File not found: ${path}`);
   }
-  if (size > MAX_INPUT_BYTES) throw new UsageError(`${path} is larger than ${MAX_INPUT_BYTES / 1024 / 1024} MB.`);
-  const text = readFileSync(full, 'utf8').replace(/^﻿/, '');
+  // Measure and read through the same descriptor, so the file cannot be swapped in between.
+  let text: string;
+  try {
+    if (fstatSync(fd).size > MAX_INPUT_BYTES) throw new UsageError(`${path} is larger than ${MAX_INPUT_BYTES / 1024 / 1024} MB.`);
+    text = readFileSync(fd, 'utf8').replace(/^﻿/, '');
+  } finally {
+    closeSync(fd);
+  }
   try {
     return JSON.parse(text);
   } catch {

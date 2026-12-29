@@ -21,7 +21,7 @@ interface Diagnosis {
 
 export function diagnoseShift(ctx: AnalyzerContext, shift: LayoutShift): Diagnosis {
   for (const hint of shift.causeHints ?? []) {
-    if (/unsized|explicit size|dimension|without.*size/i.test(hint)) return { kind: 'unsized-media', confidence: 0.8 };
+    if (/unsized|explicit size|dimension|without.{0,80}size/i.test(hint)) return { kind: 'unsized-media', confidence: 0.8 };
     if (/font/i.test(hint)) return { kind: 'web-font', confidence: 0.7 };
     if (/inject|iframe/i.test(hint)) return { kind: 'injected-content', confidence: 0.6 };
   }
